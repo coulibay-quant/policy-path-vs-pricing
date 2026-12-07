@@ -1,0 +1,6 @@
+@echo off
+REM Renommer ce fichier en tests.bat, puis double-cliquer.
+cd /d "%~dp0"
+call .venv\Scripts\activate
+python -m pytest -q
+pause

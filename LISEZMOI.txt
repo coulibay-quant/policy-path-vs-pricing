@@ -1,0 +1,18 @@
+P3 - Chemin de taux : la règle contre le marché (BCE et BoE) - code v1.0 (4 décembre 2026)
+
+Installation (une fois)
+  1. Renommer installer.txt en installer.bat, puis double-cliquer.
+  2. Ouvrir notebooks\02_seance_de_travail.ipynb dans VS Code, choisir le noyau .venv.
+
+Chaque séance
+  1. Régler la cellule de paramètres (section 1), puis "Exécuter tout".
+  2. Enregistrer le notebook (Ctrl+S), puis relancer uniquement la dernière cellule pour la copie HTML.
+  Traces : journal\journal.md et outputs\AAAA-MM-JJ\.
+
+Première séance conseillée
+  - DEMO = True pour vérifier que tout s'exécute (aucune valeur réelle).
+  - Puis DEMO = False, TELECHARGER = True : téléchargement des vraies données.
+    Si une source échoue, le message le dit ; un fichier manuel peut la remplacer (data\raw\manual\LISEZMOI.txt).
+
+Tests : renommer tests.txt en tests.bat (28 tests).
+Note théorique : P3_theorie_et_methode_v1.3.pdf (protocole gelé, section 8).

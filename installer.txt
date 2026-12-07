@@ -1,0 +1,10 @@
+@echo off
+REM Renommer ce fichier en installer.bat, puis double-cliquer.
+cd /d "%~dp0"
+py -3 -m venv .venv
+call .venv\Scripts\activate
+python -m pip install --upgrade pip
+pip install -e .[notebook,test]
+echo.
+echo Installation terminee. Ouvre notebooks\02_seance_de_travail.ipynb dans VS Code avec le noyau .venv.
+pause

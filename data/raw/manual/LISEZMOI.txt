@@ -1,0 +1,14 @@
+Fichiers manuels (prioritaires sur les téléchargements)
+
+1. Une série : <nom>.csv avec deux colonnes : date,value
+   Noms reconnus : ecb_estr, ecb_eonia, ecb_dfr, ecb_mro, ecb_spf_infl_12m, ecb_spf_infl_24m,
+   ecb_spf_gdp_12m, ecb_spf_gdp_lt, ecb_sv_beta0 ... ecb_sv_tau2, ea_esi,
+   boe_bank_rate, boe_sonia, ons_cpi_yoy, ons_gdp_monthly, ons_unemployment.
+
+2. Une courbe BoE : boe_ois_fwd.csv ou boe_gilt_fwd.csv
+   première colonne = date, puis une colonne par maturité en années (ex. 0.0833, 0.25, 0.5, 1).
+
+3. Projections du MPR de la BoE : boe_mpr_projections.csv (modèle : boe_mpr_projections_MODELE.csv)
+   colonnes : vintage_date, horizon_q (trimestres après la publication), cpi (glissement annuel, %), gdp (%)
+   Une ligne par rapport et par horizon. Sans ce fichier, la règle de la BoE utilise le repli
+   (IPC réalisé et écart de chômage), signalé dans le notebook.

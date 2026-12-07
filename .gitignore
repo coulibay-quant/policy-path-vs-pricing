@@ -1,0 +1,20 @@
+.venv/
+.venv-*/
+__pycache__/
+*.egg-info/
+.ipynb_checkpoints/
+*.bat
+# downloaded data stay local (public sources, re-downloaded by `p3 fetch`)
+data/raw/*
+!data/raw/manual/
+data/processed/*
+!data/processed/.gitkeep
+# session outputs stay local, except the dated previews (pushed before each meeting)
+outputs/*
+!outputs/.gitkeep
+!outputs/*/
+outputs/*/*
+!outputs/*/apercu_*
+# superseded versions of the theory note (v1.3 logs their changes on page 2)
+docs/P3_theorie_et_methode_v1.1.pdf
+docs/P3_theorie_et_methode_v1.2.pdf

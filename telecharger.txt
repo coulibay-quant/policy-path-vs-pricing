@@ -1,0 +1,6 @@
+@echo off
+REM Renommer ce fichier en telecharger.bat, puis double-cliquer.
+cd /d "%~dp0"
+call .venv\Scripts\activate
+p3 fetch
+pause
