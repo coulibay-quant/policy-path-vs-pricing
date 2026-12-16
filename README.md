@@ -10,7 +10,7 @@ and the results. The full theory note (French), `docs/P3_theorie_et_methode_v1.3
 choice and threshold before any run on real data (section 8). The few changes made after the first results (data
 completion, no threshold) are listed on its page 2. This code implements it.
 
-## Status (7 December 2026)
+## Status (16 December 2026)
 
 * **ECB**: the central test passes. The rule-minus-market gap predicts the next month's revision of
   the fixed-date price (Clark-West 2.22, p = 0.013, 131 out-of-sample months), and the result holds
@@ -20,7 +20,11 @@ completion, no threshold) are listed on its page 2. This code implements it.
   basis, which removes a curve artefact in October 2008).
 * **BoE**: the rule is not identified. MPR projections are conditioned on the market path for
   Bank Rate, so they already contain the policy response; the rule fails criteria 1 and 2.
-* **Live tests**: a dated preview before the 17 December 2026 meetings, then 4 February 2027.
+* **Live test, 17 December 2026**: dated preview frozen on 16 December, before both decisions:
+  [docs/P3_preview_2026-12-17.pdf](docs/P3_preview_2026-12-17.pdf),
+  SHA-256 `9a05971a59d8c1dada775ec10bdae6469c82a3688e5188465fb73e1aca3db8d6`.
+  ECB: correctly priced (the rule sits 14 bp above the curve at six months; threshold 15 bp).
+  BoE, for the record only: the rule sits 28 bp below the curve. Next live test: 4 February 2027.
 
 ## Method in one screen
 
